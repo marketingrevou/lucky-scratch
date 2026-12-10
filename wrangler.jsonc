@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "lucky-scratch",
+  "account_id": "8383f94454bf227d879221677a72a9a1",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-10",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "services": [
+    { "binding": "WORKER_SELF_REFERENCE", "service": "lucky-scratch" }
+  ],
+  "workers_dev": true,
+  "routes": [{ "pattern": "promo.revou.co", "custom_domain": true }],
+  "observability": { "enabled": true }
+}
