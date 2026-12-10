@@ -141,6 +141,9 @@ export default function PrizeReveal({ prize, userName, onPlayAgain }: Props) {
               >
                 {prize.finalPrice}
               </p>
+              {prize.bonus && (
+                <p className="mt-1 text-sm font-bold text-white">{prize.bonus}</p>
+              )}
             </div>
           )}
 

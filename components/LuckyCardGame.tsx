@@ -64,7 +64,7 @@ export default function LuckyCardGame({ variant = "default" }: Props) {
         body: JSON.stringify({
           name: userName,
           email: userEmail,
-          prize: prize.program ? `${prize.program} - ${prize.label}` : prize.label,
+          prize: [prize.program ? `${prize.program} - ${prize.label}` : prize.label, prize.bonus?.replace(/^\+\s*/, "")].filter(Boolean).join(" + "),
         }),
       });
     } catch {

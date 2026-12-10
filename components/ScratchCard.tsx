@@ -148,6 +148,9 @@ export default function ScratchCard({ prize, onRevealed, onScratchStart, onScrat
             <span className="line-through text-[#2D3436]/50">{prize.originalPrice}</span>
             {" → "}
             <span className="font-black">{prize.finalPrice}</span>
+            {prize.bonus && (
+              <span className="block mt-0.5 font-bold">{prize.bonus}</span>
+            )}
           </p>
         ) : (
           <p className="text-xs text-[#2D3436]/60 text-center px-4">{prize.description}</p>

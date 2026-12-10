@@ -8,6 +8,8 @@ export type Prize = {
   /** Program price before/after discount, shown as a strikethrough → final price. */
   originalPrice?: string;
   finalPrice?: string;
+  /** Extra perk shown under the price, e.g. "+ Free BNSP Certificate". */
+  bonus?: string;
   /** Program code prefixed to the label when saving, so submissions can be told apart. */
   program?: string;
 };
@@ -38,40 +40,43 @@ export const PRIZES: Prize[] = [
 
 export const DA_PRIZES: Prize[] = [
   {
-    id: "da-diskon-4jt",
+    id: "da-diskon-2jt-bnsp",
     program: "DA",
-    label: "Diskon Rp 4.000.000",
+    label: "Diskon Rp 2.000.000",
     emoji: "🏆",
     description: "Potongan biaya program Data Analytics",
     weight: 100,
     originalPrice: "Rp 20.999.000",
-    finalPrice: "Rp 16.999.000",
+    finalPrice: "Rp 18.999.000",
+    bonus: "+ Free BNSP Certificate",
   },
 ];
 
 export const DM_PRIZES: Prize[] = [
   {
-    id: "dm-diskon-4jt",
+    id: "dm-diskon-2jt-bnsp",
     program: "DM",
-    label: "Diskon Rp 4.000.000",
+    label: "Diskon Rp 2.000.000",
     emoji: "🏆",
     description: "Potongan biaya program Digital Marketing",
     weight: 100,
     originalPrice: "Rp 17.999.000",
-    finalPrice: "Rp 13.999.000",
+    finalPrice: "Rp 15.999.000",
+    bonus: "+ Free BNSP Certificate",
   },
 ];
 
 export const SWE_PRIZES: Prize[] = [
   {
-    id: "swe-diskon-5500rb",
+    id: "swe-diskon-3500rb-plus-1jt",
     program: "SWE",
-    label: "Diskon Rp 5.500.000",
+    label: "Diskon Rp 3.500.000",
     emoji: "🏆",
     description: "Potongan biaya program Software Engineering",
     weight: 100,
     originalPrice: "Rp 22.500.000",
-    finalPrice: "Rp 17.000.000",
+    finalPrice: "Rp 18.000.000",
+    bonus: "+ Additional Diskon Rp 1.000.000",
   },
 ];
 
